@@ -15,6 +15,11 @@ This has mainly been done based on the guidance here: https://discussions.unity
 2) Added TrackedDeviceGraphicRaycaster to the Files Canvas nested deep inside, and to SimpleFileBrowserCanvas prefab and the event system
 3) Remove the Camera nested in SimpleFileBrowserCanvas
 
+There are nested canvases (canvases inside SimpleFileBrowserCanvas) that should either be removed (via Remove Component) or their GraphicRaycaster component should be replaced with TrackedDeviceGraphicRaycaster. This should fix the input issue. If you can't see the file browser in your scene, then its Transform component needs more tweaking IMO. Try positioning and scaling it near a 3D object in your scene. You should also remove the camera child object from the prefab, it's not needed and could cause additional issues.
+
+RequestPermission returns Permission.Denied on Android
+Declare the WRITE_EXTERNAL_STORAGE permission manually in your [Plugins/Android/AndroidManifest.xml file](https://answers.unity.com/questions/982710/where-is-the-manifest-file-in-unity.html) with the tools:node="replace" attribute as follows: <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" tools:node="replace"/> (you'll need to add the xmlns:tools="http://schemas.android.com/tools" attribute to the <manifest ...> element).
+
 ## AndroidManifest.xml
 
 ```xml

@@ -2,6 +2,8 @@ File Browser: https://github.com/yasirkula/UnitySimpleFileBrowser
 https://github.com/yasirkula/UnitySimpleFileBrowser/issues/87
 https://github.com/yasirkula/UnitySimpleFileBrowser/issues/89
 
+https://discussions.unity.com/t/vr-oculus-quest-2-unity-file-browser-to-select-and-load-an-image/257860?clickref=1100ly3ZUYAG&utm_source=partnerize&utm_medium=affiliate&utm_campaign=unity_affiliate
+
 This has mainly been done based on the guidance here: https://discussions.unity.com/t/vr-oculus-quest-2-unity-file-browser-to-select-and-load-an-image/257860/5#:~:text=But%20also%20you,VR%20and%20XR.
 
 1) I have added permissions in the Awake method as advised on the FAQ
